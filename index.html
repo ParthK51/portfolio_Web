@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parth Kulkarni | Android & Cloud Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">Parth.Dev</div>
+            <div class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="container">
+            <p style="font-size: 1.5rem; color: var(--accent-android); font-weight: 600; margin-bottom: 0.5rem;">Hi, I'm
+                Parth Kulkarni</p>
+            <h1 class="hero-title">Building the Future<br>of <span class="highlight-android">Mobile</span> & <span
+                    class="highlight-cloud">Cloud</span></h1>
+            <div class="hero-subtitle">
+                I am a <span id="typing-text"></span><span class="cursor">|</span>
+            </div>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View Work</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Arsenal</h2>
+            <div class="skills-grid">
+                <!-- Android Skills -->
+                <div class="skill-card fade-in">
+                    <h3><span class="skill-icon" style="color: var(--accent-android)">A</span> Android Development</h3>
+                    <div class="skill-list">
+
+                        <span class="skill-tag android">Java</span>
+                        <span class="skill-tag android">Room Database</span>
+                        <span class="skill-tag android">Retrofit</span>
+                        <span class="skill-tag android">MVVM Architecture</span>
+                    </div>
+                </div>
+
+                <!-- Cloud Skills -->
+                <div class="skill-card fade-in">
+                    <h3><span class="skill-icon" style="color: var(--accent-cloud)">C</span> Cloud & DevOps</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag cloud">AWS (EC2, S3, Lambda)</span>
+                        <span class="skill-tag cloud">Docker</span>
+                        <span class="skill-tag cloud">Kubernetes</span>
+                        <span class="skill-tag cloud">CI/CD Pipelines</span>
+                        <span class="skill-tag cloud">Firebase</span>
+                        <span class="skill-tag cloud">Google Cloud Platform</span>
+                    </div>
+                </div>
+
+                <!-- General Skills -->
+                <div class="skill-card fade-in">
+                    <h3><span class="skill-icon">G</span> Core Engineering</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Data Structures & Algorithms</span>
+                        <span class="skill-tag">System Design</span>
+                        <span class="skill-tag">Git & GitHub</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Linux</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card fade-in">
+                    <div class="project-type type-android">Android App</div>
+                    <h3>EasyTask – Android Task Manager App </h3>
+                    <p>Developed a feature-rich task management app using Java and Android Studio with Room Database.
+                        Implemented task notifications, Text-to-Speech reminders and filtering by date and priority.</p>
+                    <div class="skill-list" style="margin-bottom: 1.5rem;">
+                        <span class="skill-tag android">Java</span>
+                        <span class="skill-tag android">Room Database</span>
+                        <span class="skill-tag cloud">TTS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/ParthK51/Task-Manager-App" class="project-link">GitHub &rarr;</a>
+
+                    </div>
+                </div>
+
+                <div class="project-card fade-in">
+                    <div class="project-type type-android">Android App</div>
+                    <h3>NoteKeeper – Android Note App</h3>
+                    <p> Built a simple note-taking app to edit, delete, and search notes.
+                        Used Room databases for local storage and clean UI for easy navigation</p>
+                    <div class="skill-list" style="margin-bottom: 1.5rem;">
+                        <span class="skill-tag android">Java</span>
+                        <span class="skill-tag android">Room Database</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/ParthK51/Task-Manager-App" class="project-link">GitHub &rarr;</a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <h2 class="section-title" style="font-size: 2rem; margin-bottom: 1rem;">Let's Connect</h2>
+            <p style="margin-bottom: 2rem;">Interested in collaborating or discussing tech? Reach out!</p>
+            <div class="cta-buttons" style="justify-content: center; margin-bottom: 3rem;">
+                <a href="mailto:parthkulkarni411@gmail.com" target="_blank" class="btn btn-primary">Send Email</a>
+                <a href="https://www.linkedin.com/in/parth-kulkarni11/" target="_blank" class="btn btn-secondary">LinkedIn</a>
+                <a href="https://github.com/ParthK51" target="_blank" class="btn btn-secondary">GitHub</a>
+            </div>
+            <p>&copy; 2026 Parth Kulkarni. Built with &hearts; and Code.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
