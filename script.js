@@ -47,7 +47,7 @@ const observer = new IntersectionObserver((entries) => {
     });
 }, observerOptions);
 
-document.querySelectorAll('.skill-card, .project-card, .section-title').forEach(el => {
+document.querySelectorAll('.skill-card, .project-card, .section-title, .timeline-item').forEach(el => {
     observer.observe(el);
 });
 
